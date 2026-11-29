@@ -20,6 +20,19 @@ edited between captures; each screen is the app's own output.
 | `08-advisor-overview.png` | advisor | `#advisor` | Consent-gated student overview with the default "Not shared" state |
 | `09-mobile-dashboard.png` | student | `#dashboard` at 390 × 844 px | Narrow-viewport reflow: hamburger navigation, stacked tiles |
 
+Three diagrams in the same folder are generated figures rather than UI captures.
+`render-figs.mjs` (kept outside the repository) renders them through the same
+headless Chrome session at device scale 2:
+
+| File | Source | What it shows |
+| ---- | ------ | ------------- |
+| `10-journey-map.png` | `docs/design/03-journey-map.md`, table J1 | Seven-step student journey with pain point and design response per step, plus moments of truth and failure branches |
+| `11-wireframes.png` | `docs/design/06-low-fi-wireframes.md`, W1–W3 | Login, dashboard and assignments wireframes, extracted verbatim from the code blocks |
+| `12-architecture.png` | `docs/design/assets/architecture.svg` | The committed architecture SVG rendered to PNG |
+
+`10` is a redraw of the Markdown table as a diagram; the wording is the table's,
+not new content. `11` embeds the Markdown code blocks unchanged.
+
 `06-import-report.png` was produced by uploading the fixture file through the
 real file input, so its counts are the app's report for that fixture: 13 of 17
 rows imported, 4 skipped (rows 5, 7, 12, 14), 2 same-day overlaps flagged and
