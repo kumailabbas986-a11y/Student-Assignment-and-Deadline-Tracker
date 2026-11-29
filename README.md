@@ -52,7 +52,9 @@ engine.js             pure logic: scoring, planning, CSV parsing (browser + Node
 script.js             app wiring: router, rendering, events, persistence
 tests/engine.test.js  automated tests for engine.js
 data/README.md        data dictionary and seeded generation
-docs/design/          personas, scenarios, journey map, requirements, IA, wireframes
+docs/design/          personas, scenarios, journey map, requirements, IA, wireframes, CG, architecture
+docs/ai-log.md        tool and AI disclosure log
+hurdle-log/           Hurdle Log and Week 12 impact analysis
 evidence/accessibility/  axe and Lighthouse before/after evidence
 evidence/usability/   consent form, task scripts, SUS, heuristic checklist, findings log
 ```
