@@ -6,10 +6,10 @@
   <meta name="description" content="A subject-based assignment and deadline tracker for Muhammad Kumail Abbas, SAP 64852.">
   <meta name="theme-color" content="#6657e8">
   <title>Student Assignment & Deadline Tracker</title>
-  <link rel="stylesheet" href="style.css?v=19">
-  <script src="mock-data.js?v=19" defer></script>
-  <script src="engine.js?v=19" defer></script>
-  <script src="script.js?v=19" defer></script>
+  <link rel="stylesheet" href="style.css?v=20">
+  <script src="mock-data.js?v=20" defer></script>
+  <script src="engine.js?v=20" defer></script>
+  <script src="script.js?v=20" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -263,6 +263,7 @@
         </section>
 
         <section class="panel advisor-panel" id="advisor-panel" hidden aria-labelledby="advisor-title">
+          <h1 class="sr-only">Advisor overview</h1>
           <div class="panel-heading">
             <div>
               <span class="mini-label">Consent-gated view</span>
@@ -346,6 +347,7 @@
 
         <div class="dashboard-grid" id="assignments">
           <section class="panel assignments-panel" aria-labelledby="assignments-title">
+            <h1 class="sr-only">Assignments</h1>
             <div class="panel-heading">
               <div><span class="mini-label" id="assignments-eyebrow">Across your subjects</span><h2 id="assignments-title">Upcoming assignments</h2></div>
               <button class="text-button" id="sort-button" type="button" title="Sorting by recommended. Change sorting order"><svg class="icon" aria-hidden="true"><use href="#icon-filter"></use></svg><span id="sort-label">Recommended</span></button>
@@ -443,6 +445,7 @@
         </section>
 
         <section class="panel submissions-panel" id="submissions" hidden aria-labelledby="submissions-title">
+          <h1 class="sr-only">Submissions</h1>
           <div class="panel-heading">
             <div><span class="mini-label">Your submitted work</span><h2 id="submissions-title">Submissions</h2><p id="submissions-description">Track the assignments you have submitted for completion.</p></div>
             <span class="subject-count" id="submission-count">0 submitted</span>
@@ -456,6 +459,7 @@
         </section>
 
         <section class="panel calendar-panel" id="calendar" hidden aria-labelledby="calendar-title">
+          <h1 class="sr-only">Deadline calendar</h1>
           <div class="panel-heading calendar-heading">
             <div><span class="mini-label">Plan ahead</span><h2 id="calendar-title">Deadline calendar</h2></div>
             <div class="calendar-controls">
@@ -471,6 +475,7 @@
         </section>
 
         <section class="panel plan-panel" id="plan" hidden aria-labelledby="plan-title">
+          <h1 class="sr-only">Study plan</h1>
           <div class="panel-heading">
             <div>
               <span class="mini-label">Study-plan builder</span>
@@ -497,6 +502,7 @@
         </section>
 
         <section class="panel resources-panel" id="resources" hidden aria-labelledby="resources-title">
+          <h1 class="sr-only">Resources</h1>
           <div class="panel-heading">
             <div>
               <span class="mini-label">Course library</span>
