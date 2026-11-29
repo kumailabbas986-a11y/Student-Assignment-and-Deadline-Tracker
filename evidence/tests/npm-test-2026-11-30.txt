@@ -1,0 +1,37 @@
+# npm test — run 2026-11-30, Node.js v24.11.1, Windows
+
+> student-deadline-tracker@1.0.0 test
+> node --test
+
+✔ daysUntil counts calendar days from today (2.5591ms)
+✔ completed work scores zero and is not ranked (0.316ms)
+✔ overdue work reaches maximum urgency (0.4003ms)
+✔ high priority outranks low priority on the same date (0.3985ms)
+✔ a nearer deadline outranks a distant one (0.2461ms)
+✔ changing weights flips the ranking (0.4395ms)
+✔ workload counts open tasks in the same week and ignores completed ones (0.2639ms)
+✔ scores always stay integers between 0 and 100 (0.8712ms)
+✔ normalizeWeights falls back to defaults and clamps values (1.3951ms)
+✔ normalizePlanSettings rejects invalid values and keeps valid ones (0.4243ms)
+✔ plan covers the requested horizon starting today (0.505ms)
+✔ plan never exceeds daily capacity (14.5035ms)
+✔ plan never schedules a task after its due date (0.8165ms)
+✔ overdue tasks are scheduled on the first day (0.387ms)
+✔ latest mode fills the due day, earliest mode fills from today (0.2828ms)
+✔ tasks that cannot fit before their deadline are reported as unplaced (0.2757ms)
+✔ completed and submitted work is excluded from the plan (0.2641ms)
+✔ splitCSVLine keeps quoted commas and escaped quotes (0.1972ms)
+✔ parseCSV imports valid rows with normalized fields (1.0172ms)
+✔ parseCSV reports empty and header-only files (0.2948ms)
+✔ parseCSV rejects a file with missing columns before importing anything (0.3219ms)
+✔ parseCSV reports each malformed row and imports the good ones (0.5755ms)
+✔ parseCSV skips duplicates of existing assignments (0.4951ms)
+✔ parseCSV flags overlapping deadlines without dropping the row (0.3924ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 159.4327
