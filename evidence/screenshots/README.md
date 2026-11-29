@@ -29,6 +29,7 @@ headless Chrome session at device scale 2:
 | `10-journey-map.png` | `docs/design/03-journey-map.md`, table J1 | Seven-step student journey with pain point and design response per step, plus moments of truth and failure branches |
 | `11-wireframes.png` | `docs/design/06-low-fi-wireframes.md`, W1–W3 | Login, dashboard and assignments wireframes, extracted verbatim from the code blocks |
 | `12-architecture.png` | `docs/design/assets/architecture.svg` | The committed architecture SVG rendered to PNG |
+| `13-sitemap.png` | `docs/design/05-information-architecture.md`, §1 | Nine routes in one shell with admin, student and advisor visibility |
 
 `10` is a redraw of the Markdown table as a diagram; the wording is the table's,
 not new content. `11` embeds the Markdown code blocks unchanged.

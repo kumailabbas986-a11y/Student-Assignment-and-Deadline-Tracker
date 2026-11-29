@@ -60,6 +60,8 @@ hurdle-log/           Hurdle Log and Week 12 impact analysis
 evidence/accessibility/  axe and Lighthouse before/after evidence
 evidence/usability/   consent form, task scripts, SUS, heuristic checklist, findings log
 evidence/performance/ search and plan rebuild timings (NFR-04)
+evidence/screenshots/  interface captures and generated figures, with provenance
+evidence/tests/       full npm test output
 ```
 
 `engine.js` exposes the same API as `window.TrackerEngine` in the browser and as a
