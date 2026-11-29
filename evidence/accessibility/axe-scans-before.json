@@ -1,0 +1,808 @@
+[
+  {
+    "label": "login-light",
+    "violations": [
+      {
+        "count": 17,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.87 (foreground color: #9298aa, background color: #ffffff, font size: 7.3pt ",
+        "targets": [
+          "#stat-subjects-caption",
+          "#stat-due-caption",
+          ".stat-card:nth-child(3) > div > small"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "login-dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.99 (foreground color: #ffffff, background color: #9285fe, font size: 10.1pt",
+        "targets": [
+          ".login-submit"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #assignments light",
+    "violations": [
+      {
+        "count": 149,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          ".weight-field[for=\"weight-urgency\"] > small"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #assignments dark",
+    "violations": [
+      {
+        "count": 23,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 4.14 (foreground color: #7f869e, background color: #222637, font size: 7.4pt ",
+        "targets": [
+          ".weight-field[for=\"weight-urgency\"] > small",
+          ".weight-field[for=\"weight-importance\"] > small",
+          ".weight-field[for=\"weight-workload\"] > small"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #submissions light",
+    "violations": [
+      {
+        "count": 98,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "article[data-assignment-id=\"calculus-derivatives\"] > .assignment-main > .assignment-info > .course-row > .course-amber.course-tag"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #submissions dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #calendar light",
+    "violations": [
+      {
+        "count": 19,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#today-button"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #calendar dark",
+    "violations": [
+      {
+        "count": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.08 (foreground color: #4a4f63, background color: #191c2c, font size: 8.6pt ",
+        "targets": [
+          "button[data-date=\"2026-10-26\"] > .calendar-day-number",
+          "button[data-date=\"2026-10-27\"] > .calendar-day-number",
+          "button[data-date=\"2026-10-28\"] > .calendar-day-number"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #plan light",
+    "violations": [
+      {
+        "count": 46,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          ".is-today.plan-day > .plan-day-head > .plan-capacity.is-full"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #plan dark",
+    "violations": [
+      {
+        "count": 29,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          "#rebuild-plan",
+          ".is-today.plan-day > .plan-task-list > .plan-task:nth-child(1) > .plan-task-copy > small",
+          ".is-today.plan-day > .plan-task-list > .plan-task:nth-child(2) > .plan-task-copy > small"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #resources light",
+    "violations": [
+      {
+        "count": 170,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          ".resource-card:nth-child(1) > .resource-card-top > .resource-updated"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #resources dark",
+    "violations": [
+      {
+        "count": 30,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 4.39 (foreground color: #9487ff, background color: #3a3025, font size: 6.7pt ",
+        "targets": [
+          ".resource-card:nth-child(3) > .resource-card-top > .type-past-paper.resource-type-badge",
+          ".resource-card:nth-child(5) > .resource-card-top > .type-past-paper.resource-type-badge",
+          ".resource-card:nth-child(6) > .resource-card-top > .type-template.resource-type-badge"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #subject/hci light",
+    "violations": [
+      {
+        "count": 140,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#subject-detail-meta > .has-overdue"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student #subject/hci dark",
+    "violations": [
+      {
+        "count": 13,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 7.7pt ",
+        "targets": [
+          "#subject-assignment-list > .assignment-item[data-assignment-id=\"hci-usability-report\"] > .has-workflow.row-actions > .submit-work[aria-label=\"Submit Usability Test Report\"][data-action=\"submit\"]",
+          "#subject-assignment-list > .assignment-item[data-assignment-id=\"gen-hci-01\"] > .has-workflow.row-actions > .submit-work[aria-label=\"Submit Problem set 1\"][data-action=\"submit\"]",
+          "#subject-assignment-list > .assignment-item[data-assignment-id=\"hci-prototype\"] > .has-workflow.row-actions > .submit-work.button-primary[data-action=\"submit\"]"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #overview light",
+    "violations": [
+      {
+        "count": 140,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#subject-detail-meta > .has-overdue"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #overview dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          ".panel-heading-actions > .admin-only.button-primary[data-open-assignment=\"\"] > span"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #assignments light",
+    "violations": [
+      {
+        "count": 143,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          ".import-hint"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #assignments dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          "#load-sample-csv"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #submissions light",
+    "violations": [
+      {
+        "count": 98,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "article[data-assignment-id=\"calculus-derivatives\"] > .assignment-main > .assignment-info > .course-row > .course-amber.course-tag"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #submissions dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #calendar light",
+    "violations": [
+      {
+        "count": 19,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#today-button"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #calendar dark",
+    "violations": [
+      {
+        "count": 8,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.08 (foreground color: #4a4f63, background color: #191c2c, font size: 8.6pt ",
+        "targets": [
+          "button[data-date=\"2026-10-26\"] > .calendar-day-number",
+          "button[data-date=\"2026-10-27\"] > .calendar-day-number",
+          "button[data-date=\"2026-10-28\"] > .calendar-day-number"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #resources light",
+    "violations": [
+      {
+        "count": 170,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          ".resource-card:nth-child(1) > .resource-card-top > .resource-updated"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #resources dark",
+    "violations": [
+      {
+        "count": 30,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 4.39 (foreground color: #9487ff, background color: #3a3025, font size: 6.7pt ",
+        "targets": [
+          ".resource-card:nth-child(3) > .resource-card-top > .type-past-paper.resource-type-badge",
+          ".resource-card:nth-child(5) > .resource-card-top > .type-past-paper.resource-type-badge",
+          ".resource-card:nth-child(6) > .resource-card-top > .type-template.resource-type-badge"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #subject/hci light",
+    "violations": [
+      {
+        "count": 140,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#subject-detail-meta > .has-overdue"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin #subject/hci dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          ".panel-heading-actions > .admin-only.button-primary[data-open-assignment=\"\"] > span"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "advisor #overview light",
+    "violations": [
+      {
+        "count": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#advisor-consent-summary"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "advisor #overview dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 3.54 (foreground color: #7e6ff2, background color: #2d2852, font size: 8.2pt ",
+        "targets": [
+          ".advisor-student-head > .avatar"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "advisor #advisor light",
+    "violations": [
+      {
+        "count": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          "#advisor-consent-summary"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "advisor #advisor dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 3.54 (foreground color: #7e6ff2, background color: #2d2852, font size: 8.2pt ",
+        "targets": [
+          ".advisor-student-head > .avatar"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin assignment-dialog light",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.87 (foreground color: #9298aa, background color: #ffffff, font size: 7.4pt ",
+        "targets": [
+          ".form-field:nth-child(2) > span > small"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin assignment-dialog dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          "#save-assignment > span"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin import-report light",
+    "violations": [
+      {
+        "count": 158,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.85 (foreground color: #9298aa, background color: #fefefe, font size: 7.6pt ",
+        "targets": [
+          "#page-workspace-label",
+          "#logout-button > span",
+          ".import-hint"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "admin import-report dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          "#load-sample-csv"
+        ]
+      },
+      {
+        "count": 1,
+        "help": "Page should contain a level-one heading",
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "sample": "Page must have a level-one heading",
+        "targets": [
+          "html"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student submission-dialog light",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 4.47 (foreground color: #686f84, background color: #f0f2f8, font size: 8.4pt ",
+        "targets": [
+          ".permission-note > span"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "student submission-dialog dark",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 2.92 (foreground color: #ffffff, background color: #9487ff, font size: 9.8pt ",
+        "targets": [
+          "#submission-form > .modal-actions > .button-primary.button[type=\"submit\"]"
+        ]
+      }
+    ]
+  }
+]

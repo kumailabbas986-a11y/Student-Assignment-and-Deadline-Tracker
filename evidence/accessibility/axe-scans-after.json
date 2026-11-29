@@ -1,0 +1,173 @@
+[
+  {
+    "label": "login|light",
+    "violations": []
+  },
+  {
+    "label": "login|dark",
+    "violations": []
+  },
+  {
+    "label": "student #overview|light",
+    "violations": []
+  },
+  {
+    "label": "student #overview|dark",
+    "violations": []
+  },
+  {
+    "label": "student #assignments|light",
+    "violations": []
+  },
+  {
+    "label": "student #assignments|dark",
+    "violations": []
+  },
+  {
+    "label": "student #submissions|light",
+    "violations": []
+  },
+  {
+    "label": "student #submissions|dark",
+    "violations": []
+  },
+  {
+    "label": "student #calendar|light",
+    "violations": []
+  },
+  {
+    "label": "student #calendar|dark",
+    "violations": []
+  },
+  {
+    "label": "student #plan|light",
+    "violations": []
+  },
+  {
+    "label": "student #plan|dark",
+    "violations": []
+  },
+  {
+    "label": "student #resources|light",
+    "violations": []
+  },
+  {
+    "label": "student #resources|dark",
+    "violations": []
+  },
+  {
+    "label": "student #subject/hci|light",
+    "violations": []
+  },
+  {
+    "label": "student #subject/hci|dark",
+    "violations": []
+  },
+  {
+    "label": "student submission-dialog|light",
+    "violations": []
+  },
+  {
+    "label": "student submission-dialog|dark",
+    "violations": []
+  },
+  {
+    "label": "admin #overview|light",
+    "violations": []
+  },
+  {
+    "label": "admin #overview|dark",
+    "violations": []
+  },
+  {
+    "label": "admin #assignments|light",
+    "violations": []
+  },
+  {
+    "label": "admin #assignments|dark",
+    "violations": []
+  },
+  {
+    "label": "admin #submissions|light",
+    "violations": []
+  },
+  {
+    "label": "admin #submissions|dark",
+    "violations": []
+  },
+  {
+    "label": "admin #calendar|light",
+    "violations": []
+  },
+  {
+    "label": "admin #calendar|dark",
+    "violations": []
+  },
+  {
+    "label": "admin #resources|light",
+    "violations": []
+  },
+  {
+    "label": "admin #resources|dark",
+    "violations": []
+  },
+  {
+    "label": "admin #subject/hci|light",
+    "violations": []
+  },
+  {
+    "label": "admin #subject/hci|dark",
+    "violations": []
+  },
+  {
+    "label": "admin assignment-dialog|light",
+    "violations": []
+  },
+  {
+    "label": "admin assignment-dialog|dark",
+    "violations": []
+  },
+  {
+    "label": "admin import-report|light",
+    "violations": []
+  },
+  {
+    "label": "admin import-report|dark",
+    "violations": []
+  },
+  {
+    "label": "advisor #overview|light",
+    "violations": [
+      {
+        "count": 1,
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "sample": "Element has insufficient color contrast of 1.18 (foreground color: #e4e5ea, background color: #f7f8fb, font size: 9.2pt ",
+        "targets": [
+          "#toast-message"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "advisor #overview|dark",
+    "violations": []
+  },
+  {
+    "label": "advisor #advisor|light",
+    "violations": []
+  },
+  {
+    "label": "advisor #advisor|dark",
+    "violations": []
+  },
+  {
+    "label": "advisor #overview retry|light",
+    "violations": []
+  },
+  {
+    "label": "advisor #overview retry|dark",
+    "violations": []
+  }
+]
