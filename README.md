@@ -52,11 +52,14 @@ engine.js             pure logic: scoring, planning, CSV parsing (browser + Node
 script.js             app wiring: router, rendering, events, persistence
 tests/engine.test.js  automated tests for engine.js
 data/README.md        data dictionary and seeded generation
+report/               Part H report skeleton (DOCX) with the six required tables
+slides/               Part I presentation deck (PPTX, 12 slides)
 docs/design/          personas, scenarios, journey map, requirements, IA, wireframes, CG, architecture
 docs/ai-log.md        tool and AI disclosure log
 hurdle-log/           Hurdle Log and Week 12 impact analysis
 evidence/accessibility/  axe and Lighthouse before/after evidence
 evidence/usability/   consent form, task scripts, SUS, heuristic checklist, findings log
+evidence/performance/ search and plan rebuild timings (NFR-04)
 ```
 
 `engine.js` exposes the same API as `window.TrackerEngine` in the browser and as a

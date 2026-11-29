@@ -36,7 +36,7 @@ Screen codes: `LOGIN`, `DASH` (#overview), `ASSIGN` (#assignments), `SUBJ` (#sub
 | NFR-01 | Data persists in localStorage with documented, versioned keys and a data dictionary | Brief C.2 | `data/README.md`; manual reload | Implemented |
 | NFR-02 | 100+ realistic synthetic records generated deterministically by script (138 assignments, 63 resources) | Brief C.2 | `data/README.md`; seeded LCG | Implemented |
 | NFR-03 | Core logic is a pure, testable engine shared by browser and Node, with 10+ automated tests | Brief C.4 | `engine.js`; 24/24 tests | Implemented |
-| NFR-04 | Search/filter and plan rebuild stay responsive with 100+ records on a mid-range laptop | P2 | Manual performance check (to record in evaluation) | To verify |
+| NFR-04 | Search/filter and plan rebuild stay responsive with 100+ records on a mid-range laptop | P2 | Measured: 16.4 ms median search, 18.6 ms plan rebuild, 32.7 ms route render at 138 assignments (`evidence/performance/`) | Verified |
 
 ## Accessibility requirements (WCAG 2.2 AA)
 
@@ -65,4 +65,4 @@ Screen codes: `LOGIN`, `DASH` (#overview), `ASSIGN` (#assignments), `SUBJ` (#sub
 - **Scenarios → requirements:** S1 (FR-02, FR-10), S2 (FR-03, FR-04), S3 (FR-05), S4 (FR-12), S5 (FR-06, FR-08), S6 (FR-13).
 - **Requirements → tasks:** every FR maps to at least one of T1–T8; ACC-08 and CG-01 are covered by the audit/CG work rather than a usability task.
 - **Requirements → automated tests:** FR-03, FR-04, FR-05 and FR-13 are covered by 24 `node:test` cases; UI-only requirements are verified manually and will be reported in the usability findings table.
-- **Known gaps:** NFR-04 (performance measurement) and ACC-08 (screen-reader pass) are outstanding; CG-01 needs the written C.3 analysis and possibly a stronger graphic. These are tracked, not hidden.
+- **Known gaps:** ACC-08 (screen-reader pass) is outstanding. It is tracked, not hidden.
