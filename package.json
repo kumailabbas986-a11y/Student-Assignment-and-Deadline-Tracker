@@ -1,0 +1,9 @@
+{
+  "name": "student-deadline-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HCI Project 01 prototype: static Student Assignment & Deadline Tracker with a testable planning engine.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
