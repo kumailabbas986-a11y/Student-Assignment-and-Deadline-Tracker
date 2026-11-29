@@ -655,13 +655,50 @@
     const rangeLabel = `${new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" }).format(monday)} – ${new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" }).format(days[6])}`;
 
     $("#week-range").textContent = rangeLabel;
-    $("#weekly-chart").setAttribute("aria-label", `Workload for ${rangeLabel}: ${totalDue} assignment${totalDue === 1 ? "" : "s"} due, ${totalDone} completed.`);
-    $("#weekly-chart").innerHTML = counts.map((item) => {
-      const height = item.total ? Math.max(12, (item.total / max) * 100) : 5;
-      const completeHeight = item.total ? (item.completed / item.total) * 100 : 0;
-      const isToday = item.key === toISODate(today);
-      return `<div class="chart-day ${isToday ? "is-today" : ""}" title="${item.total} assignment${item.total === 1 ? "" : "s"} due, ${item.completed} completed"><div class="chart-bar-wrap"><div class="chart-bar" style="height: ${height}%;"><span class="chart-bar-complete" style="height: ${completeHeight}%;"></span><span class="chart-bar-pending" style="height: ${100 - completeHeight}%;"></span></div></div><span class="chart-day-label">${new Intl.DateTimeFormat("en-GB", { weekday: "short" }).format(item.day)}</span></div>`;
+    $("#weekly-chart").setAttribute("aria-label", `Weekly workload chart for ${rangeLabel}: ${totalDue} due, ${totalDone} completed. The table below lists exact counts per day.`);
+
+    const width = 320;
+    const height = 132;
+    const pad = { top: 12, right: 8, bottom: 24, left: 26 };
+    const plotW = width - pad.left - pad.right;
+    const plotH = height - pad.top - pad.bottom;
+    const step = Math.max(1, Math.ceil(max / 4));
+    const ceiling = Math.max(step, Math.ceil(max / step) * step);
+    const slot = plotW / 7;
+    const baseline = pad.top + plotH;
+    const scaleY = (value) => baseline - (value / ceiling) * plotH;
+    const ticks = Array.from({ length: Math.round(ceiling / step) + 1 }, (_, index) => index * step);
+    const grid = ticks.map((tick) => {
+      const y = scaleY(tick);
+      return `<line class="chart-grid${tick === 0 ? " chart-baseline" : ""}" x1="${pad.left}" x2="${width - pad.right}" y1="${y}" y2="${y}"></line><text class="chart-tick" x="${pad.left - 6}" y="${y + 3}" text-anchor="end">${tick}</text>`;
     }).join("");
+
+    const bars = counts.map((item, index) => {
+      const center = pad.left + slot * (index + 0.5);
+      const barWidth = Math.min(22, slot * 0.48);
+      const x = center - barWidth / 2;
+      const totalHeight = (item.total / ceiling) * plotH;
+      const doneHeight = item.total ? (item.completed / item.total) * totalHeight : 0;
+      const pendingHeight = totalHeight - doneHeight;
+      const isToday = item.key === toISODate(today);
+      const shortLabel = new Intl.DateTimeFormat("en-GB", { weekday: "short" }).format(item.day);
+      const fullLabel = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "short" }).format(item.day);
+      const title = `${fullLabel}: ${item.total} assignment${item.total === 1 ? "" : "s"} due, ${item.completed} completed`;
+      const clipId = `week-bar-${index}`;
+      const barMarkup = item.total
+        ? `<clipPath id="${clipId}"><rect x="${x}" y="${baseline - totalHeight}" width="${barWidth}" height="${totalHeight}" rx="4"></rect></clipPath><g clip-path="url(#${clipId})" class="chart-bar-group" style="animation-delay: ${index * 35}ms"><rect class="chart-bar-pending" x="${x}" y="${baseline - totalHeight}" width="${barWidth}" height="${pendingHeight}"></rect><rect class="chart-bar-complete" x="${x}" y="${baseline - doneHeight}" width="${barWidth}" height="${doneHeight}"></rect></g>`
+        : "";
+      const labelMarkup = isToday
+        ? `<rect class="chart-today-pill" x="${center - 11}" y="${baseline + 6}" width="22" height="15" rx="5"></rect><text class="chart-day-text is-today" x="${center}" y="${baseline + 17}" text-anchor="middle">${shortLabel}</text>`
+        : `<text class="chart-day-text" x="${center}" y="${baseline + 17}" text-anchor="middle">${shortLabel}</text>`;
+      return `<g class="chart-col">${barMarkup}${labelMarkup}<title>${title}</title></g>`;
+    }).join("");
+
+    const emptyNote = totalDue === 0
+      ? `<text class="chart-empty-note" x="${pad.left + plotW / 2}" y="${pad.top + 16}" text-anchor="middle">No deadlines this week</text>`
+      : "";
+
+    $("#weekly-chart").innerHTML = `<svg class="weekly-svg" viewBox="0 0 ${width} ${height}" aria-hidden="true" focusable="false">${grid}${bars}${emptyNote}</svg>`;
 
     $("#weekly-table").innerHTML = `<table class="weekly-table"><caption>Assignments due each day, ${escapeHTML(rangeLabel)}</caption><thead><tr><th scope="col">Day</th><th scope="col">Due</th><th scope="col">Completed</th></tr></thead><tbody>${counts.map((item) => `<tr><th scope="row">${new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "short" }).format(item.day)}</th><td>${item.total}</td><td>${item.completed}</td></tr>`).join("")}</tbody></table>`;
   }

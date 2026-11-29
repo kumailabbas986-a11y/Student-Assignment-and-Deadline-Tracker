@@ -55,7 +55,7 @@ Screen codes: `LOGIN`, `DASH` (#overview), `ASSIGN` (#assignments), `SUBJ` (#sub
 
 | ID | Requirement | Source | Verification | Status |
 |---|---|---|---|---|
-| CG-01 | At least one code-generated graphic that serves a task, with palette/hierarchy/scale/transform/animation rationale, a text alternative, a reduced-motion version, and one misleading-graphic avoided | Brief C.3 | Weekly workload chart + completion ring + weekly table; C.3 analysis still to be written; consider upgrading to SVG/Canvas | Partial |
+| CG-01 | At least one code-generated graphic that serves a task, with palette/hierarchy/scale/transform/animation rationale, a text alternative, a reduced-motion version, and one misleading-graphic avoided | Brief C.3 | Code-generated SVG weekly workload chart with zero-based axis, dynamic aria-label, table alternative, fade animation disabled under reduced motion, low-bandwidth table mode (`07-cg-component.md`) | Implemented |
 | ETH-01 | Synthetic data labelled; no shaming language; estimated progress never presented as verified grades; advisor visibility gated by revocable consent | Brief C.7, P3 | Copy review; consent model; data dictionary | Implemented |
 
 ---
