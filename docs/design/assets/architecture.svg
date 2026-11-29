@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="640" viewBox="0 0 980 640" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">System architecture of the Student Assignment and Deadline Tracker</title>
+  <desc id="arch-desc">A static browser app: index.html and style.css present the UI; script.js holds state, routing and persistence; engine.js contains pure scoring, planning and CSV logic tested by 24 Node tests; mock-data.js seeds 138 assignments and 63 resources; localStorage stores nine namespaced keys. Mock sign-in, CSV merge and resources are simulated.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5f667a"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="640" fill="#ffffff"/>
+  <text x="30" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#1c2035">System architecture — Student Assignment &amp; Deadline Tracker</text>
+  <text x="30" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#5f667a">Static site, no build step, no backend. Modules, data flow, storage and simulated parts (handbook C.4).</text>
+
+  <!-- Browser UI -->
+  <rect x="30" y="84" width="580" height="104" rx="14" fill="#f7f5ff" stroke="#5f50df" stroke-width="1.5"/>
+  <text x="48" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1c2035">Browser UI — index.html + style.css</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#1c2035" text-anchor="middle">
+    <rect x="48" y="124" width="54" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="75" y="148">Sign-in</text>
+    <rect x="108" y="124" width="76" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="146" y="148">Dashboard</text>
+    <rect x="190" y="124" width="86" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="233" y="148">Assignments</text>
+    <rect x="282" y="124" width="76" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="320" y="148">Study plan</text>
+    <rect x="364" y="124" width="72" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="400" y="148">Resources</text>
+    <rect x="442" y="124" width="60" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="472" y="148">Advisor</text>
+    <rect x="508" y="124" width="66" height="40" rx="8" fill="#ffffff" stroke="#d9ddea"/><text x="541" y="148">Calendar</text>
+  </g>
+
+  <line x1="320" y1="188" x2="320" y2="228" stroke="#5f667a" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="330" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#5f667a">user events · hash routes</text>
+
+  <!-- Application layer -->
+  <rect x="30" y="236" width="580" height="116" rx="14" fill="#ffffff" stroke="#d9ddea" stroke-width="1.5"/>
+  <text x="48" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1c2035">script.js — application layer</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#3a3f55">
+    <text x="48" y="284">state · hash router · renderers · event handling</text>
+    <text x="48" y="302">toasts · undo · dialogs · focus management</text>
+    <text x="48" y="320">persistence · consent · weights · plan settings</text>
+  </g>
+
+  <line x1="165" y1="352" x2="165" y2="392" stroke="#5f667a" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="174" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#5f667a">calls</text>
+
+  <!-- Engine -->
+  <rect x="30" y="400" width="270" height="124" rx="14" fill="#e6f8f2" stroke="#0c7357" stroke-width="1.5"/>
+  <text x="48" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1c2035">engine.js — pure logic</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#3a3f55">
+    <text x="48" y="448">scoreAssignment · computePlan</text>
+    <text x="48" y="466">parseCSV · normalisers</text>
+    <text x="48" y="484">dual target: browser + Node</text>
+  </g>
+
+  <!-- Tests -->
+  <rect x="350" y="400" width="260" height="124" rx="14" fill="#ffffff" stroke="#d9ddea" stroke-width="1.5"/>
+  <text x="368" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1c2035">tests/engine.test.js</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#3a3f55">
+    <text x="368" y="448">24 node:test cases</text>
+    <text x="368" y="466">npm test · Node 18+</text>
+    <text x="368" y="484">no DOM, no storage</text>
+  </g>
+  <line x1="350" y1="462" x2="306" y2="462" stroke="#5f667a" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="325" y="456" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#5f667a" text-anchor="middle">requires()</text>
+
+  <!-- Mock data -->
+  <rect x="660" y="236" width="290" height="116" rx="14" fill="#fff5e5" stroke="#9a6512" stroke-width="1.5"/>
+  <text x="678" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1c2035">mock-data.js — synthetic seed</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#3a3f55">
+    <text x="678" y="284">3 users · 7 subjects</text>
+    <text x="678" y="302">138 assignments (12 + 7×18)</text>
+    <text x="678" y="320">63 resources · deterministic LCG</text>
+  </g>
+  <line x1="660" y1="294" x2="618" y2="294" stroke="#5f667a" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="622" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#5f667a">boot</text>
+
+  <!-- Storage -->
+  <rect x="660" y="400" width="290" height="124" rx="14" fill="#eaf2ff" stroke="#2360c9" stroke-width="1.5"/>
+  <text x="678" y="426" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#1c2035">localStorage — persistence</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#3a3f55">
+    <text x="678" y="448">9 namespaced, versioned keys</text>
+    <text x="678" y="466">assignments v3 · session · theme</text>
+    <text x="678" y="484">consent · weights · plan · dismissed</text>
+    <text x="678" y="502">import backup · low-bandwidth</text>
+  </g>
+  <path d="M 610 330 C 640 330 640 462 656 462" fill="none" stroke="#5f667a" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="620" y="394" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#5f667a">persist</text>
+
+  <rect x="646" y="218" width="318" height="146" rx="18" fill="none" stroke="#9a6512" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <text x="805" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#9a6512" text-anchor="middle">Simulated seed &amp; services — labelled in the UI</text>
+
+  <text x="30" y="580" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#5f667a">No backend · no build step · 201 synthetic records · offline-first · single-device persistence</text>
+</svg>
