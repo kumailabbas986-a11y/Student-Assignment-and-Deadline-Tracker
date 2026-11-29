@@ -15,7 +15,7 @@ persistence. No build step is required.
 - Semester 2 CSV import with per-row validation, duplicate detection, overlap warnings
   and a one-click undo
 - Low-bandwidth mode, dismissible recommendations, theme toggle
-- 138 synthetic records (75 assignments, 63 resources) for demonstration
+- 201 synthetic records (138 assignments, 63 resources) for demonstration
 
 ## Run
 
@@ -51,6 +51,10 @@ mock-data.js          seeded subjects, assignments and resources
 engine.js             pure logic: scoring, planning, CSV parsing (browser + Node)
 script.js             app wiring: router, rendering, events, persistence
 tests/engine.test.js  automated tests for engine.js
+data/README.md        data dictionary and seeded generation
+docs/design/          personas, scenarios, journey map, requirements, IA, wireframes
+evidence/accessibility/  axe and Lighthouse before/after evidence
+evidence/usability/   consent form, task scripts, SUS, heuristic checklist, findings log
 ```
 
 `engine.js` exposes the same API as `window.TrackerEngine` in the browser and as a
